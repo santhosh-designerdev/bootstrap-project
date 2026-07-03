@@ -1,0 +1,44 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* Header */
+header{
+    background-color: white;
+}
+
+/* Banner */
+.banner{
+    padding: 100px 0px;
+    background-color: #EBE5FA;
+}
+
+.banner h1{
+    font-weight: 700;
+    line-height: 42px;
+}
+h2{
+    font-weight: 700;
+}
+.my-primary-text{    
+    color: #651FFF;
+}
+/* Hero */
+.hero-container{
+    padding: 100px 0px;
+}
+
+.lightning{
+    padding: 100px 0px;
+}
+.card{         
+    padding: 20px 40px;
+    color: #ffffff;
+    background:#651FFF ;
+    border-radius: 20px;  
+} 
+.card a{
+    text-decoration: none;
+}
